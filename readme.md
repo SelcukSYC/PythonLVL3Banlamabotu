@@ -1,0 +1,1 @@
+*Discorddaki kullanıcıları banlayan bir bot*
